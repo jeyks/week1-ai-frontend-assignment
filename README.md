@@ -17,6 +17,13 @@ This project will demonstrate modern frontend development practices combined wit
 
 This project is developed using AI-assisted development workflows with Claude Code.
 
+## Goals
+
+- Build a production-quality frontend application.
+- Practice AI-assisted development.
+- Follow modern frontend engineering practices.
+- Maintain a clean and documented Git history.
+
 ## Status
 
 🚧 In development
