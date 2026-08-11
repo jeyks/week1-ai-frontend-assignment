@@ -1,10 +1,11 @@
+---
+description: Project-wide frontend development conventions
+alwaysApply: true
+---
+
 # Project Instructions
 
-## Project
-
-This is an AI-assisted frontend development project.
-
-## Tech Stack
+## Stack
 
 - Next.js
 - React
@@ -39,7 +40,6 @@ This is an AI-assisted frontend development project.
 - Avoid unnecessary duplication.
 - Do not modify unrelated files when solving a specific task.
 - Preserve existing functionality when making changes.
-- Explain significant architectural decisions.
 - Check for TypeScript errors after making changes.
 
 ## Git
@@ -53,4 +53,3 @@ Examples:
 - docs: update README
 - refactor: simplify dashboard components
 - chore: update dependencies
-
